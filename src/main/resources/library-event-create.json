@@ -1,0 +1,9 @@
+{
+  "libraryEventId": null,
+  "libraryEventType": "NEW",
+  "book": {
+    "bookId" : 123,
+    "bookName" : "Harry Potter and the Prisoner of Azkaban",
+    "bookAuthor" : "J.K Rowling"
+  }
+}
